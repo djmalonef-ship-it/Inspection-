@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Inspection Report</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Inspection Report</h1>
+      <nav>
+        <a href="daily-report.html">New Report</a>
+        <a href="admin-dashboard.html">Dashboard</a>
+      </nav>
+    </header>
+
+    <main class="app-main">
+      <section class="template-selection">
+        <label for="templateSelect">Template:</label>
+        <select id="templateSelect">
+          <option value="asphalt">Asphalt Paving</option>
+          <option value="soil">Soil Compaction</option>
+          <option value="concrete">Concrete Inspection</option>
+        </select>
+      </section>
+      <form id="reportForm"></form>
+      <div class="actions">
+        <button type="button" id="saveDraftBtn">Save Draft</button>
+        <button type="button" id="reviewBtn">Review Report</button>
+      </div>
+
+      <!-- Review modal for showing report JSON prior to submission -->
+      <div id="reviewModal" class="modal hidden">
+        <div class="modal-content">
+          <h2>Review Report</h2>
+          <pre id="reviewContent"></pre>
+          <div class="modal-actions">
+            <button id="closeReviewBtn" type="button">Close</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/report-templates.js"></script>
+    <script src="js/daily-report.js"></script>
+  </body>
+</html>
